@@ -1,0 +1,2 @@
+# Model bridge
+Run `cp .env.example .env`, set provider URL, key and model, then `npm start` with Node 22.13+. The key stays on the server. For device access use a private LAN address and bind HOST appropriately. Use HTTPS and authentication for remote deployment. A bearer token can be set in APP_API_KEY and in the client settings. A vision-capable model is needed for images; recording transcription needs a compatible audio endpoint and TRANSCRIPTION_MODEL. The bridge does not retain submitted content. Requests may be sent to your configured provider.

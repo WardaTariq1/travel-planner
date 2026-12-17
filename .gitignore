@@ -1,0 +1,9 @@
+.env
+backend/.env
+node_modules/
+.dart_tool/
+build/
+.expo/
+.DS_Store
+.gradle/
+local.properties
